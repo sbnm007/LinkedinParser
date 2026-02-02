@@ -1,0 +1,23 @@
+
+### How to use it (really quick version)
+
+1. Go to your Sales Navigator leads search results page
+2. Open DevTools → Console (F12 or right-click → Inspect)
+3. Paste the whole script and press Enter
+4. Type this and hit Enter to start:
+
+```js
+salesNavScraper.start();
+```
+
+5. Wait a few minutes while it scrolls and collects (watch the count in console)
+6. When you've got enough, stop it:
+
+```js
+salesNavScraper.stop();
+```
+
+7. Download the CSV:
+
+```js
+salesNavScraper.exportCSV();
