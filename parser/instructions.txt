@@ -7,17 +7,17 @@
 4. Type this and hit Enter to start:
 
 ```js
-salesNavScraper.start();
+window._salesNavScraper.start();
 ```
 
 5. Wait a few minutes while it scrolls and collects (watch the count in console)
 6. When you've got enough, stop it:
 
 ```js
-salesNavScraper.stop();
+window._salesNavScraper.stop();
 ```
 
 7. Download the CSV:
 
 ```js
-salesNavScraper.exportCSV();
+window._salesNavScraper.exportCSV();

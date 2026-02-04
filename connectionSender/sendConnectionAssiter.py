@@ -5,7 +5,7 @@ import logging
 import time
 import random
 
-CSV_FILE = "../parser/contacts.csv"
+CSV_FILE = "../parser/datadog.csv"
 LOG_FILE = "access.log"
 PROCESSED_COL = "Processed"
 
